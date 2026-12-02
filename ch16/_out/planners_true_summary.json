@@ -1,0 +1,137 @@
+[
+ {
+  "route": "DOCK-PICK",
+  "planner": "NavFn",
+  "length": 39.97048710398709,
+  "time_med": 0.010323778,
+  "clear_min": 0.570087712549569,
+  "clear_mean": 1.2586823153836473,
+  "turning_deg": 744.568608196147
+ },
+ {
+  "route": "DOCK-PICK",
+  "planner": "Smac2D",
+  "length": 40.38866480950655,
+  "time_med": 0.138443477,
+  "clear_min": 0.55,
+  "clear_mean": 1.207666919787709,
+  "turning_deg": 326.8597791209657
+ },
+ {
+  "route": "DOCK-PICK",
+  "planner": "ThetaStar",
+  "length": 39.242165616061854,
+  "time_med": 0.075994173,
+  "clear_min": 0.570087712549569,
+  "clear_mean": 1.2765091051635653,
+  "turning_deg": 317.21654146334964
+ },
+ {
+  "route": "DOCK-PICK",
+  "planner": "SmacHybrid",
+  "length": 39.91989221523829,
+  "time_med": 0.069794202,
+  "clear_min": 0.5385164807134504,
+  "clear_mean": 1.2830755482045924,
+  "turning_deg": 287.2177521347269
+ },
+ {
+  "route": "DOCK-PICK",
+  "planner": "SmacLattice",
+  "length": 39.858245626038,
+  "time_med": 0.013488070000000001,
+  "clear_min": 0.6000000000000001,
+  "clear_mean": 1.2476181123148802,
+  "turning_deg": 228.18235585994776
+ },
+ {
+  "route": "PICK-PACK",
+  "planner": "NavFn",
+  "length": 20.361317687702325,
+  "time_med": 0.010942119,
+  "clear_min": 0.6000000000000001,
+  "clear_mean": 1.2329602050990263,
+  "turning_deg": 297.43474356539025
+ },
+ {
+  "route": "PICK-PACK",
+  "planner": "Smac2D",
+  "length": 20.59131458423491,
+  "time_med": 0.0068357,
+  "clear_min": 0.6000000000000001,
+  "clear_mean": 1.050680362031402,
+  "turning_deg": 231.69126443257787
+ },
+ {
+  "route": "PICK-PACK",
+  "planner": "ThetaStar",
+  "length": 20.115134529175258,
+  "time_med": 0.003917659,
+  "clear_min": 0.6000000000000001,
+  "clear_mean": 1.1760550092824376,
+  "turning_deg": 359.9695961599803
+ },
+ {
+  "route": "PICK-PACK",
+  "planner": "SmacHybrid",
+  "length": 20.387586852960226,
+  "time_med": 0.013941387000000001,
+  "clear_min": 0.6000000000000001,
+  "clear_mean": 1.3024098692550061,
+  "turning_deg": 182.00244607738338
+ },
+ {
+  "route": "PICK-PACK",
+  "planner": "SmacLattice",
+  "length": 20.523592041427356,
+  "time_med": 0.021529548000000003,
+  "clear_min": 0.6000000000000001,
+  "clear_mean": 1.0867926389721643,
+  "turning_deg": 264.790323036005
+ },
+ {
+  "route": "PACK-DOCK",
+  "planner": "NavFn",
+  "length": 54.43295965688385,
+  "time_med": 0.012374477,
+  "clear_min": 1.0547511554864495,
+  "clear_mean": 1.533805814956217,
+  "turning_deg": 523.5225563908162
+ },
+ {
+  "route": "PACK-DOCK",
+  "planner": "Smac2D",
+  "length": 54.68906444726242,
+  "time_med": 0.028458153000000003,
+  "clear_min": 0.9962429422585638,
+  "clear_mean": 1.4349289973037656,
+  "turning_deg": 228.33194090322218
+ },
+ {
+  "route": "PACK-DOCK",
+  "planner": "ThetaStar",
+  "length": 54.35067098700266,
+  "time_med": 0.060073526,
+  "clear_min": 0.9513148795220223,
+  "clear_mean": 1.4795279554939176,
+  "turning_deg": 239.35596833946565
+ },
+ {
+  "route": "PACK-DOCK",
+  "planner": "SmacHybrid",
+  "length": 57.300496270422855,
+  "time_med": 0.28853660400000003,
+  "clear_min": 1.05,
+  "clear_mean": 1.4793965401654972,
+  "turning_deg": 348.3700897743776
+ },
+ {
+  "route": "PACK-DOCK",
+  "planner": "SmacLattice",
+  "length": 56.71322986990238,
+  "time_med": 0.483319985,
+  "clear_min": 1.1,
+  "clear_mean": 1.4728316781186548,
+  "turning_deg": 363.11385462286813
+ }
+]

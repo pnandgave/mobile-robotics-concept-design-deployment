@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+mr-env/
+build/
+install/
+log/
+.DS_Store
+ch0*/_out/
+ch1[0-4]/_out/
+ch17/_out/

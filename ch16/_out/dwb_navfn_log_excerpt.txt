@@ -1,0 +1,55 @@
+[INFO] [collision_monitor-9]: process started with pid [14421]
+[collision_monitor-9] [INFO] [1793215217.206418376] [collision_monitor]: 
+[collision_monitor-9] 	collision_monitor lifecycle node launched. 
+[collision_monitor-9] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-4] [INFO] [1793215218.091248533] [controller_server]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint
+[planner_server-6] [ERROR] [1793215218.709576548] [planner_server]: Inflation layer either not found or inflation is not set sufficiently for optimized non-circular collision checking capabilities. It
+[lifecycle_manager-12] [INFO] [1793215223.671525526] [lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-9] [INFO] [1793215223.675022195] [collision_monitor]: Configuring
+[collision_monitor-9] [INFO] [1793215223.701907056] [collision_monitor]: [front]: Creating Scan
+[collision_monitor-9] [INFO] [1793215223.716060279] [collision_monitor]: [rear]: Creating Scan
+[collision_monitor-9] [INFO] [1793215223.725020285] [collision_monitor]: [FootprintApproach]: Creating Polygon
+[collision_monitor-9] [INFO] [1793215223.725208156] [collision_monitor]: [FootprintApproach]: Polygon points are not defined. Using dynamic subscription instead.
+[collision_monitor-9] [INFO] [1793215223.725463527] [collision_monitor]: [FootprintApproach]: Making footprint subscriber on /local_costmap/published_footprint topic
+[lifecycle_manager-12] [INFO] [1793215227.784019596] [lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-9] [INFO] [1793215227.784715541] [collision_monitor]: Activating
+[collision_monitor-9] [INFO] [1793215227.784748824] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-12] [INFO] [1793215227.907460117] [lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[collision_monitor-9] [INFO] [1793215494.178029575] [collision_monitor]: Robot to approach for 1.200000 seconds away from collision
+[controller_server-4] [ERROR] [1793215628.897212453] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1793215628.906712839] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [ERROR] [1793215717.422362524] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1793215717.431485320] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[collision_monitor-9] [INFO] [1793215718.231997539] [collision_monitor]: Robot to continue normal operation
+[collision_monitor-9] [INFO] [1793215719.071470634] [collision_monitor]: Robot to approach for 1.200000 seconds away from collision
+[controller_server-4] [ERROR] [1793215802.974361036] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1793215802.990912284] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [ERROR] [1793215887.956236717] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1793215887.981286619] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [ERROR] [1793215971.977782499] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1793215971.994427790] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-7] [INFO] [1793215972.009323700] [behavior_server]: Running spin
+[collision_monitor-9] [INFO] [1793215972.443643115] [collision_monitor]: Robot to continue normal operation
+[behavior_server-7] [INFO] [1793215988.624132350] [behavior_server]: spin completed successfully
+[collision_monitor-9] [INFO] [1793216025.012106149] [collision_monitor]: Robot to approach for 1.200000 seconds away from collision
+[controller_server-4] [ERROR] [1793216106.204915059] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1793216106.217840127] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [ERROR] [1793216194.973492861] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1793216194.988529831] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-7] [INFO] [1793216195.004481208] [behavior_server]: Running wait
+[collision_monitor-9] [INFO] [1793216195.716774484] [collision_monitor]: Robot to continue normal operation
+[behavior_server-7] [INFO] [1793216237.404698909] [behavior_server]: wait completed successfully
+[collision_monitor-9] [INFO] [1793216237.467459380] [collision_monitor]: Robot to approach for 1.200000 seconds away from collision
+[controller_server-4] [ERROR] [1793216330.665479931] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1793216330.681131227] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [ERROR] [1793216423.590532790] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1793216423.612832602] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-7] [INFO] [1793216423.625193593] [behavior_server]: Running backup
+[behavior_server-7] [WARN] [1793216509.728966259] [behavior_server]: [backup] [ActionServer] Aborting handle.
+[collision_monitor-9] [INFO] [1793216509.916497816] [collision_monitor]: Robot to continue normal operation
+[collision_monitor-9] [INFO] [1793216510.517507145] [collision_monitor]: Robot to approach for 1.200000 seconds away from collision
+[controller_server-4] [ERROR] [1793216603.873445066] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1793216603.899072369] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [ERROR] [1793216696.625813132] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1793216696.644588083] [controller_server]: [follow_path] [ActionServer] Aborting handle.

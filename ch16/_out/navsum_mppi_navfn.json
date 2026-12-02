@@ -1,0 +1,53 @@
+{
+ "tag": "mppi_navfn",
+ "controller": "MPPI",
+ "planner": "NavFn",
+ "init": null,
+ "legs": [
+  {
+   "leg": "PICK",
+   "status": 4,
+   "time": 66.4,
+   "recoveries": 0,
+   "final_error": 0.15578404991695746,
+   "length": 40.774618784596306,
+   "mean_speed": 0.614075584105366,
+   "v_max": 0.8193986113677554,
+   "clearance_min": 0.05,
+   "lat_acc_max": 0.3689986416953285,
+   "loc_rms": 0.3194000038044118,
+   "loc_max": 0.7966482558126275
+  },
+  {
+   "leg": "PACK",
+   "status": 4,
+   "time": 34.268,
+   "recoveries": 0,
+   "final_error": 0.07892304287952147,
+   "length": 20.89765412044907,
+   "mean_speed": 0.6098299906749466,
+   "v_max": 0.7595170523229565,
+   "clearance_min": 0.25,
+   "lat_acc_max": 0.23934115889116153,
+   "loc_rms": 0.39964848216354776,
+   "loc_max": 0.8480871086317698
+  },
+  {
+   "leg": "DOCK",
+   "status": 4,
+   "time": 86.08,
+   "recoveries": 0,
+   "final_error": 0.09649702864275855,
+   "length": 54.69403634192061,
+   "mean_speed": 0.6353861099200814,
+   "v_max": 0.7837511439036666,
+   "clearance_min": 0.7905694150420949,
+   "lat_acc_max": 0.23067245181084586,
+   "loc_rms": 0.19037931169917752,
+   "loc_max": 0.4914201615347511
+  }
+ ],
+ "total_time": 186.748,
+ "total_length": 116.36630924696598,
+ "all_succeeded": true
+}

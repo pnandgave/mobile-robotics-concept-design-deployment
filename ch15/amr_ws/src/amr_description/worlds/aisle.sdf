@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<!-- A short warehouse aisle: one rack bay and an end wall. -->
+<sdf version="1.9">
+  <world name="aisle">
+    <physics name="1ms" type="ode">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system"
+            name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system"
+            name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system"
+            name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system"
+            name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin filename="gz-sim-imu-system"
+            name="gz::sim::systems::Imu"/>
+
+    <light type="directional" name="sun">
+      <pose>0 0 10 0 0 0</pose>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <model name="floor">
+      <static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><plane>
+          <normal>0 0 1</normal><size>40 40</size></plane></geometry>
+        </collision>
+        <visual name="v"><geometry><plane>
+          <normal>0 0 1</normal><size>40 40</size></plane></geometry>
+        </visual>
+      </link>
+    </model>
+
+    <!-- rack bay 3.0 to 5.0 m along x, 4.8 to 6.0 m to the left -->
+    <model name="rack">
+      <static>true</static>
+      <pose>4.0 5.4 1.0 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box>
+          <size>2.0 1.2 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box>
+          <size>2.0 1.2 2.0</size></box></geometry></visual>
+      </link>
+    </model>
+
+    <!-- end wall with its face at x = 8.0 m -->
+    <model name="wall">
+      <static>true</static>
+      <pose>8.1 0 1.0 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box>
+          <size>0.2 10 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box>
+          <size>0.2 10 2.0</size></box></geometry></visual>
+      </link>
+    </model>
+  </world>
+</sdf>

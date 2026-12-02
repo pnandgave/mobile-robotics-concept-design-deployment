@@ -1,0 +1,30 @@
+$ ros2 control list_hardware_components
+Hardware Component 1
+	name: amr_drive
+	type: system
+	plugin name: mock_components/GenericSystem
+	state: id=3 label=active
+	read/write rate: 100 Hz
+	is_async: False
+	command interfaces
+		right_wheel_joint/velocity [available] [claimed]
+		left_wheel_joint/velocity [available] [claimed]
+$ ros2 control list_hardware_interfaces
+[INFO] [1793116118.437361818] [_ros2cli_7936]: waiting for service /controller_manager/list_hardware_interfaces to become available...
+command interfaces
+	diff_drive_controller/angular/velocity [available] [unclaimed]
+	diff_drive_controller/linear/velocity [available] [unclaimed]
+	left_wheel_joint/velocity [available] [claimed]
+	right_wheel_joint/velocity [available] [claimed]
+state interfaces
+	left_wheel_joint/position
+	left_wheel_joint/velocity
+	right_wheel_joint/position
+	right_wheel_joint/velocity
+$ ros2 control list_controllers
+diff_drive_controller   diff_drive_controller/DiffDriveController      active
+joint_state_broadcaster joint_state_broadcaster/JointStateBroadcaster  active
+$ ros2 topic info /diff_drive_controller/cmd_vel
+Type: geometry_msgs/msg/TwistStamped
+Publisher count: 0
+Subscription count: 1

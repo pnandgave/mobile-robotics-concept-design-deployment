@@ -1,0 +1,9 @@
+# Same image as warehouse_slam_toolbox.yaml, with the origin moved by the
+# dock pose (3.0, 10.0) so that map coordinates are warehouse coordinates.
+image: warehouse_slam_toolbox.pgm
+mode: trinary
+resolution: 0.050
+origin: [-0.114, -0.052, 0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.196

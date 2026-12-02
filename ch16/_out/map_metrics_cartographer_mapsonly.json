@@ -1,0 +1,23 @@
+{
+ "tag": "cartographer_mapsonly",
+ "map_cells_occ": 9045,
+ "occ_err_mean": 0.04575386789907521,
+ "occ_err_p95": 0.25,
+ "occ_within_0p1": 0.6797125483692648,
+ "completeness": 0.32399840542156666,
+ "false_free_cells": 12546,
+ "map_size_m": [
+  61.2,
+  22.35
+ ],
+ "slam_rms": 0.08139261991840094,
+ "slam_max": 0.19475166236392874,
+ "slam_final": 0.08341906291541817,
+ "slam_yaw_rms_deg": 0.19130379040783255,
+ "odom_rms": 0.25978418725430336,
+ "odom_max": 1.061155375553406,
+ "odom_final": 1.0530716804273912,
+ "odom_yaw_rms_deg": 0.6806049326148095,
+ "route_length": 284.03309058856644,
+ "duration_sim": 410.90000000000003
+}

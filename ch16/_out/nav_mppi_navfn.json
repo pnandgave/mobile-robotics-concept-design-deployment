@@ -1,0 +1,38 @@
+{
+ "tag": "mppi_navfn",
+ "controller": "MPPI",
+ "planner": "NavFn",
+ "init": null,
+ "legs": [
+  {
+   "leg": "PICK",
+   "accepted": true,
+   "status": 4,
+   "error_code": 0,
+   "time": 66.4,
+   "recoveries": 0,
+   "final_error": 0.15578404991695746,
+   "final_yaw_error": 0.4549562046433179
+  },
+  {
+   "leg": "PACK",
+   "accepted": true,
+   "status": 4,
+   "error_code": 0,
+   "time": 34.268,
+   "recoveries": 0,
+   "final_error": 0.07892304287952147,
+   "final_yaw_error": 13.25123723736829
+  },
+  {
+   "leg": "DOCK",
+   "accepted": true,
+   "status": 4,
+   "error_code": 0,
+   "time": 86.08,
+   "recoveries": 0,
+   "final_error": 0.09649702864275855,
+   "final_yaw_error": 13.099507661249469
+  }
+ ]
+}

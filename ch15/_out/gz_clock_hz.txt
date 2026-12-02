@@ -1,0 +1,5 @@
+WARNING: topic [/clock] does not appear to be published yet
+average rate: 326.062
+	min: 0.000s max: 0.079s std dev: 0.01008s window: 200
+average rate: 346.093
+	min: 0.000s max: 0.072s std dev: 0.00879s window: 200

@@ -1,0 +1,53 @@
+{
+ "tag": "rpp_navfn_amcl2",
+ "controller": "RPP",
+ "planner": "NavFn",
+ "init": null,
+ "legs": [
+  {
+   "leg": "PICK",
+   "status": 4,
+   "time": 41.032,
+   "recoveries": 0,
+   "final_error": 0.09650108537559957,
+   "length": 39.49574670563473,
+   "mean_speed": 0.9625596292073195,
+   "v_max": 1.0000068043403174,
+   "clearance_min": 0.2,
+   "lat_acc_max": 0.8357482171708598,
+   "loc_rms": 0.11096735390736276,
+   "loc_max": 0.2555548875021823
+  },
+  {
+   "leg": "PACK",
+   "status": 4,
+   "time": 22.365999999999993,
+   "recoveries": 0,
+   "final_error": 0.18208353922561352,
+   "length": 20.096644757241613,
+   "mean_speed": 0.8985354894590727,
+   "v_max": 1.0000086029768018,
+   "clearance_min": 0.30000000000000004,
+   "lat_acc_max": 0.7327169659746804,
+   "loc_rms": 0.12087504537119485,
+   "loc_max": 0.26709811016951374
+  },
+  {
+   "leg": "DOCK",
+   "status": 4,
+   "time": 61.792000000000016,
+   "recoveries": 0,
+   "final_error": 0.18283406128812987,
+   "length": 54.06142703578533,
+   "mean_speed": 0.8748936275858576,
+   "v_max": 1.000000526891657,
+   "clearance_min": 0.7433034373659253,
+   "lat_acc_max": 0.29514772931687233,
+   "loc_rms": 0.04968432363415314,
+   "loc_max": 0.15184048539380732
+  }
+ ],
+ "total_time": 125.19,
+ "total_length": 113.65381849866168,
+ "all_succeeded": true
+}

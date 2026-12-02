@@ -1,0 +1,162 @@
+<?xml version="1.0"?>
+<!-- Running-example warehouse AMR (Chapters 3, 7, 9).
+     base_link lies on the floor, midway between the drive wheels. -->
+<robot name="amr" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:arg name="sim_mode" default="mock"/>   <!-- mock | gz -->
+
+  <!-- geometry and masses -->
+  <xacro:property name="L" value="0.90"/>        <!-- chassis length -->
+  <xacro:property name="W" value="0.60"/>        <!-- chassis width -->
+  <xacro:property name="z_bot" value="0.05"/>    <!-- underside -->
+  <xacro:property name="z_deck" value="0.30"/>   <!-- deck height -->
+  <xacro:property name="m_body" value="55.2"/>   <!-- 60 - wheels - castors -->
+  <xacro:property name="z_cg" value="0.163"/>    <!-- empty robot, Ch. 3 -->
+  <xacro:property name="r_w" value="0.075"/>     <!-- drive wheel radius -->
+  <xacro:property name="w_w" value="0.05"/>      <!-- tyre width, assumed -->
+  <xacro:property name="m_w" value="1.2"/>
+  <xacro:property name="track" value="0.50"/>
+  <xacro:property name="r_c" value="0.05"/>      <!-- castor wheel radius -->
+  <xacro:property name="m_c" value="0.6"/>
+  <xacro:property name="w_max" value="20.94"/>   <!-- 200 r/min in rad/s -->
+
+  <!-- inertia of uniform solids about their centres -->
+  <xacro:macro name="box_inertia" params="m x y z">
+    <inertia ixx="${m*(y*y+z*z)/12}" iyy="${m*(x*x+z*z)/12}"
+             izz="${m*(x*x+y*y)/12}" ixy="0" ixz="0" iyz="0"/>
+  </xacro:macro>
+  <xacro:macro name="cylinder_inertia" params="m r h">
+    <!-- axis along the link's z axis -->
+    <inertia ixx="${m*(3*r*r+h*h)/12}" iyy="${m*(3*r*r+h*h)/12}"
+             izz="${m*r*r/2}" ixy="0" ixz="0" iyz="0"/>
+  </xacro:macro>
+
+  <link name="base_link"/>
+
+  <link name="chassis">
+    <visual>
+      <origin xyz="0 0 ${(z_bot+z_deck)/2}"/>
+      <geometry><box size="${L} ${W} ${z_deck-z_bot}"/></geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 ${(z_bot+z_deck)/2}"/>
+      <geometry><box size="${L} ${W} ${z_deck-z_bot}"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 ${z_cg}"/>
+      <mass value="${m_body}"/>
+      <xacro:box_inertia m="${m_body}" x="${L}" y="${W}"
+                         z="${z_deck-z_bot}"/>
+    </inertial>
+  </link>
+  <joint name="chassis_joint" type="fixed">
+    <parent link="base_link"/><child link="chassis"/>
+  </joint>
+
+  <!-- drive wheels: side = 1 (left) or -1 (right) -->
+  <xacro:macro name="drive_wheel" params="prefix side">
+    <link name="${prefix}_wheel">
+      <visual>
+        <origin rpy="${pi/2} 0 0"/>
+        <geometry><cylinder radius="${r_w}" length="${w_w}"/></geometry>
+      </visual>
+      <!-- a sphere touches the floor at one point under the wheel
+           centre; a cylinder can touch at its edges (Sec. 15.6) -->
+      <collision>
+        <geometry><sphere radius="${r_w}"/></geometry>
+      </collision>
+      <inertial>
+        <origin rpy="${pi/2} 0 0"/>
+        <mass value="${m_w}"/>
+        <xacro:cylinder_inertia m="${m_w}" r="${r_w}" h="${w_w}"/>
+      </inertial>
+    </link>
+    <joint name="${prefix}_wheel_joint" type="continuous">
+      <parent link="base_link"/><child link="${prefix}_wheel"/>
+      <origin xyz="0 ${side*track/2} ${r_w}"/>
+      <axis xyz="0 1 0"/>
+      <limit effort="100" velocity="${w_max}"/>
+    </joint>
+  </xacro:macro>
+  <xacro:drive_wheel prefix="left" side="1"/>
+  <xacro:drive_wheel prefix="right" side="-1"/>
+
+  <!-- castors, modelled as frictionless spheres -->
+  <xacro:macro name="castor" params="name x y">
+    <link name="${name}">
+      <collision><geometry><sphere radius="${r_c}"/></geometry></collision>
+      <visual><geometry><sphere radius="${r_c}"/></geometry></visual>
+      <inertial>
+        <mass value="${m_c}"/>
+        <inertia ixx="${0.4*m_c*r_c*r_c}" iyy="${0.4*m_c*r_c*r_c}"
+                 izz="${0.4*m_c*r_c*r_c}" ixy="0" ixz="0" iyz="0"/>
+      </inertial>
+    </link>
+    <joint name="${name}_joint" type="fixed">
+      <parent link="base_link"/><child link="${name}"/>
+      <origin xyz="${x} ${y} ${r_c}"/>
+    </joint>
+    <gazebo reference="${name}">
+      <mu1>0.0</mu1><mu2>0.0</mu2>
+    </gazebo>
+  </xacro:macro>
+  <xacro:castor name="castor_fl" x="0.35" y="0.22"/>
+  <xacro:castor name="castor_fr" x="0.35" y="-0.22"/>
+  <xacro:castor name="castor_rl" x="-0.35" y="0.22"/>
+  <xacro:castor name="castor_rr" x="-0.35" y="-0.22"/>
+
+  <!-- sensors: frames only (meshes omitted) -->
+  <xacro:macro name="sensor_frame" params="name xyz rpy">
+    <link name="${name}"/>
+    <joint name="${name}_joint" type="fixed">
+      <parent link="base_link"/><child link="${name}"/>
+      <origin xyz="${xyz}" rpy="${rpy}"/>
+    </joint>
+  </xacro:macro>
+  <xacro:sensor_frame name="laser_front" xyz="0.45 0 0.15" rpy="0 0 0"/>
+  <xacro:sensor_frame name="laser_rear" xyz="-0.45 0 0.15"
+                      rpy="0 0 ${pi}"/>
+  <xacro:sensor_frame name="imu_link" xyz="0 0 0.20" rpy="0 0 0"/>
+  <!-- depth cameras on the front face: one 15 deg down, one 20 deg up -->
+  <xacro:macro name="camera" params="name y pitch">
+    <xacro:sensor_frame name="${name}_link" xyz="0.45 ${y} 0.25"
+                        rpy="0 ${pitch} 0"/>
+    <!-- REP 103 optical frame: z forward, x right, y down -->
+    <link name="${name}_optical_frame"/>
+    <joint name="${name}_optical_joint" type="fixed">
+      <parent link="${name}_link"/><child link="${name}_optical_frame"/>
+      <origin rpy="${-pi/2} 0 ${-pi/2}"/>
+    </joint>
+  </xacro:macro>
+  <xacro:camera name="camera_low" y="0.10" pitch="${15*pi/180}"/>
+  <xacro:camera name="camera_high" y="-0.10" pitch="${-20*pi/180}"/>
+
+  <!-- ros2_control: the same joints, real or simulated hardware -->
+  <ros2_control name="amr_drive" type="system">
+    <hardware>
+      <xacro:if value="${'$(arg sim_mode)' == 'mock'}">
+        <plugin>mock_components/GenericSystem</plugin>
+        <param name="calculate_dynamics">true</param>
+      </xacro:if>
+      <xacro:if value="${'$(arg sim_mode)' == 'gz'}">
+        <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+      </xacro:if>
+    </hardware>
+    <xacro:macro name="wheel_interfaces" params="joint">
+      <joint name="${joint}">
+        <command_interface name="velocity">
+          <param name="min">${-w_max}</param>
+          <param name="max">${w_max}</param>
+        </command_interface>
+        <state_interface name="position"/>
+        <state_interface name="velocity"/>
+      </joint>
+    </xacro:macro>
+    <xacro:wheel_interfaces joint="left_wheel_joint"/>
+    <xacro:wheel_interfaces joint="right_wheel_joint"/>
+  </ros2_control>
+
+  <xacro:if value="${'$(arg sim_mode)' == 'gz'}">
+    <xacro:include filename="amr.gazebo.xacro"/>
+  </xacro:if>
+</robot>

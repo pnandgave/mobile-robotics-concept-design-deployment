@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the book."
+title: "Mobile Robotics: Concept, Design and Deployment — companion code (simulation, mapping and ROS 2 programs)"
+authors:
+  - family-names: Nandgave
+    given-names: Pankaj B.
+  - family-names: Raykar
+    given-names: Sunil J.
+license: MIT
+preferred-citation:
+  type: book
+  title: "Mobile Robotics: Concept, Design and Deployment — An Engineer's Guide to Developing Autonomous Mobile Robots"
+  authors:
+    - family-names: Nandgave
+      given-names: Pankaj B.
+    - family-names: Raykar
+      given-names: Sunil J.

@@ -1,0 +1,9 @@
+# Goal: which charger to dock at
+string dock_id
+---
+# Result
+bool success
+float32 lateral_error   # m, at contact
+---
+# Feedback
+float32 distance_remaining   # m

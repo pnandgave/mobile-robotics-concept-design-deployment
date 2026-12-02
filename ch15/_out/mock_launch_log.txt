@@ -1,0 +1,58 @@
+[INFO] [launch]: All log files can be found below <ros_env>/roslog/2026-10-27-15-26-19-851921-vm-6268
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [6272]
+[INFO] [ros2_control_node-2]: process started with pid [6274]
+[INFO] [spawner-3]: process started with pid [6276]
+[INFO] [spawner-4]: process started with pid [6282]
+[robot_state_publisher-1] [INFO] [1793114780.098310170] [robot_state_publisher]: Robot initialized
+[ros2_control_node-2] [INFO] [1793114780.106236408] [controller_manager]: Using Steady (Monotonic) clock for triggering controller manager cycles.
+[ros2_control_node-2] [INFO] [1793114780.116574477] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[ros2_control_node-2] [INFO] [1793114780.116697513] [controller_manager]: update rate is 100 Hz
+[ros2_control_node-2] [INFO] [1793114780.116703791] [controller_manager]: Overruns handling is : enabled
+[ros2_control_node-2] [INFO] [1793114780.116713678] [controller_manager]: Spawning controller_manager RT thread with scheduler priority: 50
+[ros2_control_node-2] [INFO] [1793114780.117410460] [controller_manager]: Successful set up FIFO RT scheduling policy with priority 50.
+[ros2_control_node-2] [INFO] [1793114780.127551256] [controller_manager]: Received robot description from topic.
+[ros2_control_node-2] [INFO] [1793114780.127638494] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[ros2_control_node-2] [INFO] [1793114780.134023968] [controller_manager]: Loading hardware 'amr_drive' 
+[ros2_control_node-2] [INFO] [1793114780.134487371] [controller_manager]: Loaded hardware 'amr_drive' from plugin 'mock_components/GenericSystem'
+[ros2_control_node-2] [INFO] [1793114780.134536275] [controller_manager]: Initialize hardware 'amr_drive' 
+[ros2_control_node-2] [INFO] [1793114780.154364941] [controller_manager]: Successful initialization of hardware 'amr_drive'
+[ros2_control_node-2] [INFO] [1793114780.154493818] [controller_manager]: Activating component 'amr_drive'.
+[ros2_control_node-2] [INFO] [1793114780.154504124] [resource_manager]: 'configure' hardware 'amr_drive' 
+[ros2_control_node-2] [INFO] [1793114780.154510524] [resource_manager]: Successful 'configure' of hardware 'amr_drive'
+[ros2_control_node-2] [INFO] [1793114780.154514089] [resource_manager]: 'activate' hardware 'amr_drive' 
+[ros2_control_node-2] [INFO] [1793114780.154517789] [resource_manager]: Successful 'activate' of hardware 'amr_drive'
+[ros2_control_node-2] [INFO] [1793114780.154540167] [controller_manager]: Registering statistics for : amr_drive
+[ros2_control_node-2] [INFO] [1793114780.154634719] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[spawner-3] [INFO] [1793114780.399928422] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+[ros2_control_node-2] [INFO] [1793114780.905494411] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[ros2_control_node-2] [INFO] [1793114780.905582669] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[ros2_control_node-2] [INFO] [1793114780.917110870] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file <ros_env>/ws15/install/amr_description/share/amr_description/config/amr_controllers.yaml 
+[spawner-3] [INFO] [1793114780.939414062] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[ros2_control_node-2] [INFO] [1793114780.941400076] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[ros2_control_node-2] [INFO] [1793114780.941492824] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[ros2_control_node-2] [INFO] [1793114780.960381374] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[ros2_control_node-2] [INFO] [1793114780.967845763] [controller_manager]: Successfully switched controllers!
+[spawner-3] [INFO] [1793114780.979504377] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[spawner-4] [INFO] [1793114781.078353835] [spawner_diff_drive_controller]: waiting for service /controller_manager/list_controllers to become available...
+[INFO] [spawner-3]: process has finished cleanly [pid 6276]
+[ros2_control_node-2] [WARN] [1793114781.302310436] [controller_manager]: Overrun detected! The controller manager missed its desired rate of 100 Hz. The loop took 84.730477 ms (missed cycles : 9).
+[ros2_control_node-2] [INFO] [1793114781.332647896] [controller_manager]: Loading controller : 'diff_drive_controller' of type 'diff_drive_controller/DiffDriveController'
+[ros2_control_node-2] [INFO] [1793114781.332707709] [controller_manager]: Loading controller 'diff_drive_controller'
+[ros2_control_node-2] [INFO] [1793114781.335901443] [controller_manager]: Controller 'diff_drive_controller' node arguments: --ros-args --params-file <ros_env>/ws15/install/amr_description/share/amr_description/config/amr_controllers.yaml 
+[spawner-4] [INFO] [1793114781.359380383] [spawner_diff_drive_controller]: Loaded diff_drive_controller
+[ros2_control_node-2] [INFO] [1793114781.365785417] [controller_manager]: Configuring controller: 'diff_drive_controller'
+[ros2_control_node-2] [INFO] [1793114781.384463086] [controller_manager]: Activating controllers: [ diff_drive_controller ]
+[ros2_control_node-2] [INFO] [1793114781.387791209] [controller_manager]: Successfully switched controllers!
+[spawner-4] [INFO] [1793114781.399218928] [spawner_diff_drive_controller]: Configured and activated diff_drive_controller
+[INFO] [spawner-4]: process has finished cleanly [pid 6282]
+[ros2_control_node-2] [WARN] [1793114781.867747351] [diff_drive_controller]: Velocity command timed out. Braking.
+[ros2_control_node-2] [WARN] [1793114785.830855111] [controller_manager]: Overrun detected! The controller manager missed its desired rate of 100 Hz. The loop took 43.275195 ms (missed cycles : 5).
+[ros2_control_node-2] [WARN] [1793114787.317808076] [controller_manager]: Overrun detected! The controller manager missed its desired rate of 100 Hz. The loop took 30.228750 ms (missed cycles : 4).
+[ros2_control_node-2] [WARN] [1793114788.527403762] [controller_manager]: Overrun detected! The controller manager missed its desired rate of 100 Hz. The loop took 69.824102 ms (missed cycles : 7).
+[ros2_control_node-2] [WARN] [1793114796.493927854] [controller_manager]: Overrun detected! The controller manager missed its desired rate of 100 Hz. The loop took 26.348228 ms (missed cycles : 3).
+[ros2_control_node-2] [WARN] [1793114804.221408328] [controller_manager]: Overrun detected! The controller manager missed its desired rate of 100 Hz. The loop took 13.828977 ms (missed cycles : 2).
+[ros2_control_node-2] [WARN] [1793114806.275884907] [controller_manager]: Overrun detected! The controller manager missed its desired rate of 100 Hz. The loop took 28.305326 ms (missed cycles : 3).
+[ros2_control_node-2] [WARN] [1793114821.682834457] [controller_manager]: Overrun detected! The controller manager missed its desired rate of 100 Hz. The loop took 25.255173 ms (missed cycles : 3).
+[ros2_control_node-2] [WARN] [1793114823.212760382] [controller_manager]: Overrun detected! The controller manager missed its desired rate of 100 Hz. The loop took 15.180774 ms (missed cycles : 2).
+[ros2_control_node-2] [WARN] [1793114824.897648800] [diff_drive_controller]: Velocity command timed out. Braking.

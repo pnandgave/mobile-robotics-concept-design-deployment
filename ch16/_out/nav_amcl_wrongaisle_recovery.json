@@ -1,0 +1,19 @@
+{
+ "tag": "amcl_wrongaisle_recovery",
+ "controller": "RPP",
+ "planner": "NavFn",
+ "init": [
+  20.0,
+  13.5,
+  0.0
+ ],
+ "legs": [
+  {
+   "leg": "PICK",
+   "accepted": true,
+   "status": "timeout",
+   "time": 150.202,
+   "recoveries": 14
+  }
+ ]
+}

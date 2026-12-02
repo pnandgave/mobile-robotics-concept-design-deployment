@@ -1,0 +1,23 @@
+[controller_server-4] [INFO] [1793209828.201329804] [controller_server]: getting progress checker plugins..
+[controller_server-4] [INFO] [1793209828.436407776] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-4] [INFO] [1793209828.442934690] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[behavior_server-7] [INFO] [1793209835.125895004] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-7] [INFO] [1793209835.217913471] [behavior_server]: Configuring spin
+[behavior_server-7] [INFO] [1793209839.140734065] [behavior_server]: Activating spin
+[controller_server-4] [INFO] [1793209855.210251382] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [WARN] [1793209855.210329858] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[controller_server-4] [ERROR] [1793210007.339564060] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1793210007.352078296] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [INFO] [1793210007.370541757] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [ERROR] [1793210134.762515940] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1793210134.775429838] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [INFO] [1793210135.012514619] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [ERROR] [1793210242.004578190] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1793210242.016755976] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-4] [INFO] [1793210242.031039965] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [ERROR] [1793210361.253457886] [controller_server]: Failed to make progress
+[controller_server-4] [WARN] [1793210361.265115167] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-7] [INFO] [1793210361.296809300] [behavior_server]: Running spin
+[behavior_server-7] [INFO] [1793210361.299192834] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-7] [INFO] [1793210380.301280256] [behavior_server]: spin completed successfully
+[controller_server-4] [INFO] [1793210380.374756059] [controller_server]: Received a goal, begin computing control effort.

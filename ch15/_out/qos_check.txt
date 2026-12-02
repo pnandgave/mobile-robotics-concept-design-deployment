@@ -1,0 +1,12 @@
+test | publisher | subscription | received of 5 | incompatible event
+matched | reliable | reliable | 5 | False
+matched | reliable | best effort | 5 | False
+matched | best effort | best effort | 5 | False
+matched | best effort | reliable | 0 | True
+matched | sensor data | default (reliable) | 0 | True
+matched | default (reliable) | sensor data | 5 | False
+matched | volatile | transient local | 0 | True
+late joiner | transient local, depth 1 | transient local | 1 | False
+late joiner | transient local, depth 10 | transient local | 5 | False
+late joiner | transient local, depth 1 | volatile | 0 | False
+late joiner | volatile | volatile | 0 | False

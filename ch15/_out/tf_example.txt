@@ -1,0 +1,5 @@
+point in laser frame [1.7321 1.    ]
+map->base_link [12.5146  3.2735] 11.5
+by hand: point in map [14.4535  4.6885]
+tf2:     point in map 14.4535 4.6885 0.15
+map->odom recovered [ 0.2  -0.15] 1.5

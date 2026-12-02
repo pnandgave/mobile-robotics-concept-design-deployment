@@ -1,0 +1,60 @@
+[INFO] [launch]: All log files can be found below <ros_env>/roslog/2026-10-27-15-12-04-400493-vm-4779
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [battery_node-1]: process started with pid [4782]
+[INFO] [charger_node-2]: process started with pid [4784]
+[INFO] [dock_server-3]: process started with pid [4786]
+[INFO] [battery_monitor-4]: process started with pid [4788]
+[battery_monitor-4] [INFO] [1793113925.993598616] [battery_monitor]: soc 0.258
+[battery_monitor-4] [INFO] [1793113926.973559907] [battery_monitor]: soc 0.257
+[battery_monitor-4] [INFO] [1793113927.973584155] [battery_monitor]: soc 0.255
+[battery_monitor-4] [INFO] [1793113928.973563902] [battery_monitor]: soc 0.253
+[battery_monitor-4] [INFO] [1793113929.973482994] [battery_monitor]: soc 0.252
+[battery_monitor-4] [INFO] [1793113930.973546699] [battery_monitor]: soc 0.250
+[battery_monitor-4] [INFO] [1793113931.973541100] [battery_monitor]: soc 0.248
+[battery_monitor-4] [INFO] [1793113931.975011234] [battery_monitor]: low battery: docking at dock_1
+[dock_server-3] [INFO] [1793113931.999090860] [dock_server]: docking at dock_1
+[battery_monitor-4] [INFO] [1793113932.884092754] [battery_monitor]: distance remaining 0.9 m
+[battery_monitor-4] [INFO] [1793113932.973653185] [battery_monitor]: soc 0.247
+[battery_monitor-4] [INFO] [1793113933.884972976] [battery_monitor]: distance remaining 0.8 m
+[battery_monitor-4] [INFO] [1793113933.973529318] [battery_monitor]: soc 0.245
+[battery_monitor-4] [INFO] [1793113934.884180511] [battery_monitor]: distance remaining 0.7 m
+[battery_monitor-4] [INFO] [1793113934.973559683] [battery_monitor]: soc 0.244
+[battery_monitor-4] [INFO] [1793113935.884512816] [battery_monitor]: distance remaining 0.6 m
+[battery_monitor-4] [INFO] [1793113935.974489790] [battery_monitor]: soc 0.242
+[battery_monitor-4] [INFO] [1793113936.884175144] [battery_monitor]: distance remaining 0.5 m
+[battery_monitor-4] [INFO] [1793113936.973439134] [battery_monitor]: soc 0.240
+[battery_monitor-4] [INFO] [1793113937.884543927] [battery_monitor]: distance remaining 0.4 m
+[battery_monitor-4] [INFO] [1793113937.973995616] [battery_monitor]: soc 0.239
+[battery_monitor-4] [INFO] [1793113938.890244651] [battery_monitor]: distance remaining 0.3 m
+[battery_monitor-4] [INFO] [1793113938.973476272] [battery_monitor]: soc 0.237
+[battery_monitor-4] [INFO] [1793113939.885061980] [battery_monitor]: distance remaining 0.2 m
+[battery_monitor-4] [INFO] [1793113939.973500886] [battery_monitor]: soc 0.235
+[battery_monitor-4] [INFO] [1793113940.884489073] [battery_monitor]: distance remaining 0.1 m
+[battery_monitor-4] [INFO] [1793113940.973772436] [battery_monitor]: soc 0.234
+[battery_monitor-4] [INFO] [1793113941.884592656] [battery_monitor]: distance remaining 0.0 m
+[battery_monitor-4] [INFO] [1793113941.974019761] [battery_monitor]: soc 0.232
+[charger_node-2] [INFO] [1793113942.010993104] [charger_node]: charging on
+[battery_node-1] [INFO] [1793113942.012991340] [battery_node]: charging = True
+[battery_monitor-4] [INFO] [1793113942.016564905] [battery_monitor]: docked: success=True
+[battery_monitor-4] [INFO] [1793113942.973585353] [battery_monitor]: soc 0.240
+[battery_monitor-4] [INFO] [1793113943.973809329] [battery_monitor]: soc 0.249
+[battery_monitor-4] [INFO] [1793113944.973863350] [battery_monitor]: soc 0.257
+[battery_monitor-4] [INFO] [1793113945.974926345] [battery_monitor]: soc 0.265
+[battery_monitor-4] [INFO] [1793113946.973602445] [battery_monitor]: soc 0.274
+[battery_monitor-4] [INFO] [1793113947.974057489] [battery_monitor]: soc 0.282
+[battery_monitor-4] [INFO] [1793113948.973860303] [battery_monitor]: soc 0.290
+[battery_monitor-4] [INFO] [1793113949.974212738] [battery_monitor]: soc 0.299
+[battery_monitor-4] [INFO] [1793113950.973933536] [battery_monitor]: soc 0.307
+[battery_monitor-4] [INFO] [1793113951.973491553] [battery_monitor]: soc 0.315
+[battery_monitor-4] [INFO] [1793113952.973982552] [battery_monitor]: soc 0.324
+[battery_monitor-4] [INFO] [1793113953.973573830] [battery_monitor]: soc 0.332
+[battery_monitor-4] [INFO] [1793113954.973295811] [battery_monitor]: soc 0.340
+[battery_monitor-4] [INFO] [1793113955.973759495] [battery_monitor]: soc 0.349
+[battery_monitor-4] [INFO] [1793113956.973982577] [battery_monitor]: soc 0.357
+[battery_monitor-4] [INFO] [1793113957.973799617] [battery_monitor]: soc 0.365
+[battery_monitor-4] [INFO] [1793113958.974757467] [battery_monitor]: soc 0.374
+[battery_monitor-4] [INFO] [1793113959.973976689] [battery_monitor]: soc 0.382
+[battery_monitor-4] [INFO] [1793113960.973303868] [battery_monitor]: soc 0.390
+[battery_monitor-4] [INFO] [1793113961.974136770] [battery_monitor]: soc 0.399
+[battery_monitor-4] [INFO] [1793113962.973474381] [battery_monitor]: soc 0.407
+[battery_monitor-4] [INFO] [1793113963.974044066] [battery_monitor]: soc 0.415

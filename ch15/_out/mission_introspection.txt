@@ -1,0 +1,55 @@
+$ ros2 node list
+/battery_monitor
+/battery_node
+/charger_node
+/dock_server
+$ ros2 topic list -t
+/battery_state [sensor_msgs/msg/BatteryState]
+/charging [std_msgs/msg/Bool]
+/parameter_events [rcl_interfaces/msg/ParameterEvent]
+/rosout [rcl_interfaces/msg/Log]
+$ ros2 service list -t
+/charger/enable [std_srvs/srv/SetBool]
+$ ros2 action list -t
+/dock [amr_interfaces/action/Dock]
+$ ros2 param get /battery_monitor low_soc
+Double value is: 0.25
+$ ros2 param set /battery_node rate_hz -1.0
+Setting parameter failed: rate_hz must be > 0
+$ ros2 topic info -v /charging
+Type: std_msgs/msg/Bool
+
+Publisher count: 1
+
+Node name: charger_node
+Node namespace: /
+Topic type: std_msgs/msg/Bool
+Topic type hash: RIHS01_feb91e995ff9ebd09c0cb3d2aed18b11077585839fb5db80193b62d74528f6c9
+Endpoint type: PUBLISHER
+GID: 01.0f.78.fd.b0.12.e5.6a.00.00.00.00.00.00.13.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 1
+
+Node name: battery_node
+Node namespace: /
+Topic type: std_msgs/msg/Bool
+Topic type hash: RIHS01_feb91e995ff9ebd09c0cb3d2aed18b11077585839fb5db80193b62d74528f6c9
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.78.fd.ae.12.47.c8.00.00.00.00.00.00.14.04
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: TRANSIENT_LOCAL
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+

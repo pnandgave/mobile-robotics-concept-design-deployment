@@ -1,0 +1,29 @@
+{
+ "tag": "amcl_wrongaisle",
+ "controller": "RPP",
+ "planner": "NavFn",
+ "init": [
+  20.0,
+  13.5,
+  0.0
+ ],
+ "legs": [
+  {
+   "leg": "PICK",
+   "status": "timeout",
+   "time": 150.24300000000002,
+   "recoveries": 14,
+   "final_error": null,
+   "length": 13.758499095194036,
+   "mean_speed": 0.09157497584043206,
+   "v_max": 1.0000067673258592,
+   "clearance_min": 0.05,
+   "lat_acc_max": 0.5533791183054496,
+   "loc_rms": 4.995272556069245,
+   "loc_max": 17.107686140614927
+  }
+ ],
+ "total_time": 150.24300000000002,
+ "total_length": 13.758499095194036,
+ "all_succeeded": false
+}

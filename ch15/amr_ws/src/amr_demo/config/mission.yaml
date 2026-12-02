@@ -1,0 +1,20 @@
+battery_node:
+  ros__parameters:
+    capacity_ah: 50.0
+    discharge_a: 4.93
+    charge_a: 25.0
+    initial_soc: 0.26
+    rate_hz: 1.0
+    time_scale: 60.0      # one simulated minute per second
+
+battery_monitor:
+  ros__parameters:
+    low_soc: 0.25
+    dock_id: dock_1
+
+dock_server:
+  ros__parameters:
+    approach_distance: 1.0
+    approach_speed: 0.1
+    feedback_hz: 10.0
+    known_docks: [dock_1, dock_2]

@@ -1,0 +1,38 @@
+{
+ "tag": "rpp_navfn_amcl2",
+ "controller": "RPP",
+ "planner": "NavFn",
+ "init": null,
+ "legs": [
+  {
+   "leg": "PICK",
+   "accepted": true,
+   "status": 4,
+   "error_code": 0,
+   "time": 41.032,
+   "recoveries": 0,
+   "final_error": 0.09650108537559957,
+   "final_yaw_error": 1.2006655603094123
+  },
+  {
+   "leg": "PACK",
+   "accepted": true,
+   "status": 4,
+   "error_code": 0,
+   "time": 22.365999999999993,
+   "recoveries": 0,
+   "final_error": 0.18208353922561352,
+   "final_yaw_error": 13.693109456284176
+  },
+  {
+   "leg": "DOCK",
+   "accepted": true,
+   "status": 4,
+   "error_code": 0,
+   "time": 61.792000000000016,
+   "recoveries": 0,
+   "final_error": 0.18283406128812987,
+   "final_yaw_error": 13.2931104293423
+  }
+ ]
+}

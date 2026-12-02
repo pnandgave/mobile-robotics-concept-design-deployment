@@ -1,0 +1,81 @@
+[INFO] [launch]: All log files can be found below <ros_env>/roslog/2026-10-27-15-22-16-843323-vm-5966
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gazebo-1]: process started with pid [5970]
+[INFO] [robot_state_publisher-2]: process started with pid [5972]
+[INFO] [create-3]: process started with pid [5975]
+[INFO] [parameter_bridge-4]: process started with pid [5978]
+[INFO] [spawner-5]: process started with pid [5980]
+[INFO] [spawner-6]: process started with pid [5984]
+[robot_state_publisher-2] [INFO] [1793114537.313832246] [robot_state_publisher]: Robot initialized
+[create-3] [INFO] [1793114537.386696445] [ros_gz_sim]: Requesting list of world names.
+[parameter_bridge-4] [INFO] [1793114537.431258652] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1793114537.431847692] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/laser_front/scan (gz.msgs.LaserScan) -> /laser_front/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1793114537.440995161] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/laser_rear/scan (gz.msgs.LaserScan) -> /laser_rear/scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1793114537.442203995] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu (gz.msgs.IMU) -> /imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1793114537.446740922] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/ground_truth (gz.msgs.Odometry) -> /ground_truth (nav_msgs/msg/Odometry)] (Lazy 0)
+[spawner-5] [INFO] [1793114537.703060083] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+[create-3] [INFO] [1793114537.959823956] [ros_gz_sim]: Waiting messages on topic [robot_description].
+[create-3] [INFO] [1793114537.972184777] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-3]: process has finished cleanly [pid 5975]
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_link"]/sensor[@name="imu"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_link"]/sensor[@name="laser_front"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="amr"]/link[@name="base_link"]/sensor[@name="laser_rear"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-1] [INFO] [1793114539.715712791] [gz_ros_control]: Loading controller_manager
+[gazebo-1] [INFO] [1793114539.732743639] [controller_manager]: Using ROS clock for triggering controller manager cycles.
+[gazebo-1] [WARN] [1793114539.732782516] [controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[gazebo-1] [INFO] [1793114539.742093217] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[gazebo-1] [WARN] [1793114539.742139094] [gz_ros_control]: Waiting RM to load and initialize hardware...
+[gazebo-1] [INFO] [1793114539.885673709] [controller_manager]: Received robot description from topic.
+[gazebo-1] [INFO] [1793114539.886376707] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[gazebo-1] [INFO] [1793114539.892847478] [gz_ros_control]: The position_proportional_gain has been set to: 0.1
+[gazebo-1] [INFO] [1793114539.892935379] [gz_ros_control]: Loading joint: left_wheel_joint
+[gazebo-1] [INFO] [1793114539.892946532] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793114539.892949672] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793114539.892954278] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793114539.892958488] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793114539.892961006] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793114539.892972876] [gz_ros_control]: Loading joint: right_wheel_joint
+[gazebo-1] [INFO] [1793114539.892975801] [gz_ros_control]: 	State:
+[gazebo-1] [INFO] [1793114539.892978247] [gz_ros_control]: 		 position
+[gazebo-1] [INFO] [1793114539.892980686] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793114539.892983036] [gz_ros_control]: 	Command:
+[gazebo-1] [INFO] [1793114539.892985086] [gz_ros_control]: 		 velocity
+[gazebo-1] [INFO] [1793114539.893016169] [gz_ros_control]: Loading sensor: imu
+[gazebo-1] [INFO] [1793114539.893019878] [gz_ros_control]: 	State:
+[gazebo-1] [WARN] [1793114539.893022813] [gz_ros_control]: IMU sensor 'imu' not found in hardware_info, skipping.
+[gazebo-1] [INFO] [1793114539.893081810] [controller_manager]: Initialize hardware 'amr_drive' 
+[gazebo-1] [WARN] [1793114539.893093300] [controller_manager.hardware_component.system.amr_drive]: Executor is not available during hardware component initialization for 'amr_drive'. Skipping node creation!
+[gazebo-1] [INFO] [1793114539.893117341] [controller_manager]: Successful initialization of hardware 'amr_drive'
+[gazebo-1] [INFO] [1793114539.893187808] [controller_manager]: Activating component 'amr_drive'.
+[gazebo-1] [INFO] [1793114539.893195157] [resource_manager]: 'configure' hardware 'amr_drive' 
+[gazebo-1] [INFO] [1793114539.893200480] [gz_ros_control]: System Successfully configured!
+[gazebo-1] [INFO] [1793114539.893205768] [resource_manager]: Successful 'configure' of hardware 'amr_drive'
+[gazebo-1] [INFO] [1793114539.893209291] [resource_manager]: 'activate' hardware 'amr_drive' 
+[gazebo-1] [INFO] [1793114539.893213217] [resource_manager]: Successful 'activate' of hardware 'amr_drive'
+[gazebo-1] [WARN] [1793114539.893235082] [controller_manager]: Component 'amr_drive' does not have read or write statistics initialized, skipping registration.
+[gazebo-1] [INFO] [1793114539.893239372] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[spawner-5] [INFO] [1793114541.471739656] [spawner_joint_state_broadcaster]: Setting controller param "params_file" to "['/tmp/launch_params_chmfweeh']" for joint_state_broadcaster
+[gazebo-1] [INFO] [1793114541.474719740] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[gazebo-1] [INFO] [1793114541.474774470] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[gazebo-1] [INFO] [1793114541.489012285] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file <ros_env>/ws15/install/amr_description/share/amr_description/config/amr_controllers.yaml -p use_sim_time:=true --params-file /tmp/launch_params_chmfweeh --param use_sim_time:=true 
+[spawner-5] [INFO] [1793114541.511549945] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[gazebo-1] [INFO] [1793114541.515161618] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[gazebo-1] [INFO] [1793114541.515291692] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[gazebo-1] [INFO] [1793114541.543053996] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[gazebo-1] [WARN] [1793114541.806404644] [gz_ros_control]:  Desired controller update period (0.01 s) is slower than the gazebo simulation period (0.001 s).
+[gazebo-1] [INFO] [1793114542.372220027] [controller_manager]: Successfully switched controllers!
+[spawner-5] [INFO] [1793114542.385705119] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[spawner-6] [INFO] [1793114542.592516496] [spawner_diff_drive_controller]: waiting for service /controller_manager/list_controllers to become available...
+[INFO] [spawner-5]: process has finished cleanly [pid 5980]
+[spawner-6] [INFO] [1793114542.681605694] [spawner_diff_drive_controller]: Setting controller param "params_file" to "['/tmp/launch_params_ixxax0kb']" for diff_drive_controller
+[gazebo-1] [INFO] [1793114542.773702175] [controller_manager]: Loading controller : 'diff_drive_controller' of type 'diff_drive_controller/DiffDriveController'
+[gazebo-1] [INFO] [1793114542.773762153] [controller_manager]: Loading controller 'diff_drive_controller'
+[gazebo-1] [INFO] [1793114542.782011101] [controller_manager]: Controller 'diff_drive_controller' node arguments: --ros-args --params-file <ros_env>/ws15/install/amr_description/share/amr_description/config/amr_controllers.yaml -p use_sim_time:=true --params-file /tmp/launch_params_ixxax0kb --param use_sim_time:=true 
+[spawner-6] [INFO] [1793114542.899594838] [spawner_diff_drive_controller]: Loaded diff_drive_controller
+[gazebo-1] [INFO] [1793114542.906213944] [controller_manager]: Configuring controller: 'diff_drive_controller'
+[gazebo-1] [INFO] [1793114542.954156367] [controller_manager]: Activating controllers: [ diff_drive_controller ]
+[gazebo-1] [INFO] [1793114542.963565389] [controller_manager]: Successfully switched controllers!
+[spawner-6] [INFO] [1793114543.042971615] [spawner_diff_drive_controller]: Configured and activated diff_drive_controller
+[INFO] [spawner-6]: process has finished cleanly [pid 5984]
+[gazebo-1] [WARN] [1793114544.302271914] [diff_drive_controller]: Velocity command timed out. Braking.
+[gazebo-1] [WARN] [1793114695.636182097] [diff_drive_controller]: Velocity command timed out. Braking.

@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="warehouse">
+    <physics name="1ms" type="ode">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"/>
+    <light type="directional" name="sun">
+      <pose>30 10 20 0 0 0</pose><direction>-0.5 0.1 -0.9</direction>
+    </light>
+    <model name="floor"><static>true</static>
+      <link name="link">
+        <collision name="c"><geometry><plane><normal>0 0 1</normal><size>80 40</size></plane></geometry></collision>
+        <visual name="v"><geometry><plane><normal>0 0 1</normal><size>80 40</size></plane></geometry></visual>
+      </link></model>
+    <model name="wall_0"><static>true</static>
+      <pose>30.000 -0.100 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>60.400 0.200 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>60.400 0.200 2.0</size></box></geometry></visual></link></model>
+    <model name="wall_1"><static>true</static>
+      <pose>30.000 20.100 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>60.400 0.200 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>60.400 0.200 2.0</size></box></geometry></visual></link></model>
+    <model name="wall_2"><static>true</static>
+      <pose>-0.100 10.000 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>0.200 20.000 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.200 20.000 2.0</size></box></geometry></visual></link></model>
+    <model name="wall_3"><static>true</static>
+      <pose>60.100 10.000 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>0.200 20.000 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.200 20.000 2.0</size></box></geometry></visual></link></model>
+    <model name="obj_0"><static>true</static>
+      <pose>30.000 0.600 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>40.000 1.200 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>40.000 1.200 2.0</size></box></geometry></visual></link></model>
+    <model name="obj_1"><static>true</static>
+      <pose>19.500 5.400 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>19.000 2.400 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>19.000 2.400 2.0</size></box></geometry></visual></link></model>
+    <model name="obj_2"><static>true</static>
+      <pose>40.500 5.400 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>19.000 2.400 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>19.000 2.400 2.0</size></box></geometry></visual></link></model>
+    <model name="obj_3"><static>true</static>
+      <pose>19.500 10.800 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>19.000 2.400 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>19.000 2.400 2.0</size></box></geometry></visual></link></model>
+    <model name="obj_4"><static>true</static>
+      <pose>40.500 10.800 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>19.000 2.400 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>19.000 2.400 2.0</size></box></geometry></visual></link></model>
+    <model name="obj_5"><static>true</static>
+      <pose>19.500 15.600 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>19.000 1.200 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>19.000 1.200 2.0</size></box></geometry></visual></link></model>
+    <model name="obj_6"><static>true</static>
+      <pose>40.500 15.600 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>19.000 1.200 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>19.000 1.200 2.0</size></box></geometry></visual></link></model>
+    <model name="obj_7"><static>true</static>
+      <pose>30.000 18.000 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>40.000 1.200 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>40.000 1.200 2.0</size></box></geometry></visual></link></model>
+    <model name="obj_8"><static>true</static>
+      <pose>6.200 6.200 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>0.400 0.400 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.400 0.400 2.0</size></box></geometry></visual></link></model>
+    <model name="obj_9"><static>true</static>
+      <pose>6.200 14.200 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>0.400 0.400 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.400 0.400 2.0</size></box></geometry></visual></link></model>
+    <model name="obj_10"><static>true</static>
+      <pose>54.000 4.500 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>2.000 3.000 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>2.000 3.000 2.0</size></box></geometry></visual></link></model>
+    <model name="obj_11"><static>true</static>
+      <pose>54.000 15.500 1.0 0 0 0</pose>
+      <link name="link"><collision name="c"><geometry><box><size>2.000 3.000 2.0</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>2.000 3.000 2.0</size></box></geometry></visual></link></model>
+  </world>
+</sdf>
