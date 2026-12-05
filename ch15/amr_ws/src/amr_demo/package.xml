@@ -4,7 +4,7 @@
   <version>0.1.0</version>
   <description>Battery, charger and docking nodes for the running example.</description>
   <maintainer email="author@example.com">Book author</maintainer>
-  <license>Apache-2.0</license>
+  <license>MIT</license>
 
   <exec_depend>rclpy</exec_depend>
   <exec_depend>sensor_msgs</exec_depend>

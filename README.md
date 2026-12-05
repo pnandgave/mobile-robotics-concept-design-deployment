@@ -1,6 +1,6 @@
 # Mobile Robotics: companion code
 
-Simulation, mapping and ROS 2 programs for the book
+Simulation, mapping and ROS™ 2 programs for the book
 
 **Mobile Robotics: Concept, Design and Deployment**
 *An Engineer's Guide to Developing Autonomous Mobile Robots*
@@ -72,7 +72,11 @@ The programs use, but do not include, the following open-source software, each u
 
 ## Licence
 
-The code in this repository is the authors' own work and is released under the MIT licence (see `LICENSE`). The text and figures of the book are not covered by this licence and remain under the copyright of the authors.
+The code in this repository is the authors' own work and is released under the MIT licence (see `LICENSE`), except two configuration files adapted from Nav2 (Apache-2.0) and slam_toolbox (LGPL-2.1), which keep those licences; see `THIRD_PARTY_NOTICES.md` and the `LICENSES` folder. The text and figures of the book are not covered by these licences and remain under the copyright of the authors.
+
+## Trademarks
+
+ROS is a trademark of Open Source Robotics Foundation. This repository is not sponsored or endorsed by Open Robotics. Other product names are trademarks of their respective owners.
 
 ## Citing
 

@@ -18,7 +18,7 @@ setup(
     maintainer='Book author',
     maintainer_email='author@example.com',
     description='Battery, charger and docking nodes for the running example.',
-    license='Apache-2.0',
+    license='MIT',
     entry_points={
         'console_scripts': [
             'battery_node = amr_demo.battery_node:main',
